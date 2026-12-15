@@ -1,4 +1,4 @@
-# Olá, eu sou o Jonas! 👋
+# Olá, eu sou o Jonas!
 
 **Consultor SAP SD na IBM | Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedor em formação**
 
@@ -8,13 +8,13 @@ Tenho interesse em conectar tecnologia e negócio: entender processos, resolver 
 
 ---
 
-## 🚀 Sobre mim
+##  Sobre mim
 
-- 💼 Trabalho na **IBM**, na área de consultoria **SAP SD**.
-- 🎓 Estudo **Análise e Desenvolvimento de Sistemas (ADS)** na UNICID.
-- 🧩 Tenho interesse em processos de negócio, sistemas ERP e integração de soluções.
-- 💻 Estou desenvolvendo uma segunda frente de carreira em **Engenharia de Software**.
-- 🌎 Inglês intermediário; em constante evolução para atuar em ambientes internacionais.
+-  Trabalho na **IBM**, na área de consultoria **SAP SD**.
+-  Estudo **Análise e Desenvolvimento de Sistemas (ADS)** na UNICID.
+-  Tenho interesse em processos de negócio, sistemas ERP e integração de soluções.
+-  Estou desenvolvendo uma segunda frente de carreira em **Engenharia de Software**.
+-  Inglês intermediário; em constante evolução para atuar em ambientes internacionais.
 
 ## 🧭 Áreas de interesse
 
@@ -43,11 +43,11 @@ Tenho interesse em conectar tecnologia e negócio: entender processos, resolver 
 
 > As tecnologias da segunda seção representam meus estudos e objetivos de desenvolvimento — não uma declaração de experiência profissional avançada.
 
-## 📌 O que você encontrará por aqui
+##  O que você encontrará por aqui
 
 Este perfil reúne meus estudos, experimentos e projetos práticos. Quero usar os repositórios para demonstrar minha evolução em desenvolvimento, dados, cloud e soluções ligadas ao universo SAP.
 
-## 📊 GitHub
+##  GitHub
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jonashmsilva-dev&show_icons=true&theme=transparent&hide_border=true&rank_icon=github)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jonashmsilva-dev&layout=compact&theme=transparent&hide_border=true)

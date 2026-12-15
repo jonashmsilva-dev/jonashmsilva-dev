@@ -16,7 +16,7 @@ Tenho interesse em conectar tecnologia e negócio: entender processos, resolver 
 -  Estou desenvolvendo uma segunda frente de carreira em **Engenharia de Software**.
 -  Inglês intermediário; em constante evolução para atuar em ambientes internacionais.
 
-## 🧭 Áreas de interesse
+##  Áreas de interesse
 
 | Área | Foco |
 | --- | --- |
@@ -25,7 +25,7 @@ Tenho interesse em conectar tecnologia e negócio: entender processos, resolver 
 | **Dados** | SQL, Apache Spark e fundamentos de engenharia de dados |
 | **Cloud & DevOps** | AWS, Git, GitHub e fundamentos de CI/CD |
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 **Experiência e contato atual**
 
